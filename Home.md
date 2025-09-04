@@ -1,1 +1,1 @@
-Welcome to the Pointer wiki!
+Welcome to pointer wiki!!
