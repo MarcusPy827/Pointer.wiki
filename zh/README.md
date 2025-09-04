@@ -1,4 +1,4 @@
-简体中文 | [English](../en/README.md)
+简体中文 | [English](../en/README)
 
 # 欢迎来到Pointer Wiki
 
